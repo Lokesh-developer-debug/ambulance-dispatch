@@ -1,0 +1,2 @@
+[console_scripts]
+server = ambulance_dispatch.server.app:main
